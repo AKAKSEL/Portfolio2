@@ -352,6 +352,9 @@
 
 .skill-icon {
   margin-bottom: 1rem;
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
 }
 
 .skill-name {

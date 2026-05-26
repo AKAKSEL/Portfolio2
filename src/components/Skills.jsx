@@ -1,17 +1,26 @@
-import { Layout, Smartphone, Code2, Database, Terminal, FileJson, Layers, FileCode2, Globe, Braces } from 'lucide-react';
+import htmlIcon from '../assets/html5.png';
+import cssIcon from '../assets/css3.png';
+import jsIcon from '../assets/js.png';
+import reactIcon from '../assets/react.png';
+import tailwindIcon from '../assets/tailwind.png';
+import bootstrapIcon from '../assets/bootstrap.png';
+import phpIcon from '../assets/php.png';
+import javaIcon from '../assets/java.png';
+import mysqlIcon from '../assets/mysql.png';
+import androidIcon from '../assets/androidstudio.png';
 
 function Skills() {
   const skills = [
-    { name: 'HTML', type: 'Frontend', icon: <Globe className="skill-icon" size={40} color="#E34F26" />, border: 'border-html' },
-    { name: 'CSS', type: 'Frontend', icon: <Layers className="skill-icon" size={40} color="#1572B6" />, border: 'border-css' },
-    { name: 'JavaScript', type: 'Language', icon: <FileJson className="skill-icon" size={40} color="#F7DF1E" />, border: 'border-js' },
-    { name: 'React', type: 'Frontend', icon: <Layout className="skill-icon" size={40} color="#61DAFB" />, border: 'border-react' },
-    { name: 'Tailwind', type: 'CSS Framework', icon: <FileCode2 className="skill-icon" size={40} color="#38B2AC" />, border: 'border-tailwind' },
-    { name: 'Bootstrap', type: 'CSS Framework', icon: <Code2 className="skill-icon" size={40} color="#7952B3" />, border: 'border-bootstrap' },
-    { name: 'PHP', type: 'Backend', icon: <Terminal className="skill-icon" size={40} color="#777BB4" />, border: 'border-php' },
-    { name: 'Java', type: 'Language', icon: <Braces className="skill-icon" size={40} color="#007396" />, border: 'border-java' },
-    { name: 'MySQL', type: 'Database', icon: <Database className="skill-icon" size={40} color="#4479A1" />, border: 'border-mysql' },
-    { name: 'Android Studio', type: 'Mobile', icon: <Smartphone className="skill-icon" size={40} color="#3DDC84" />, border: 'border-android' }
+    { name: 'HTML', type: 'Frontend', icon: htmlIcon, border: 'border-html' },
+    { name: 'CSS', type: 'Frontend', icon: cssIcon, border: 'border-css' },
+    { name: 'JavaScript', type: 'Language', icon: jsIcon, border: 'border-js' },
+    { name: 'React', type: 'Frontend', icon: reactIcon, border: 'border-react' },
+    { name: 'Tailwind', type: 'CSS Framework', icon: tailwindIcon, border: 'border-tailwind' },
+    { name: 'Bootstrap', type: 'CSS Framework', icon: bootstrapIcon, border: 'border-bootstrap' },
+    { name: 'PHP', type: 'Backend', icon: phpIcon, border: 'border-php' },
+    { name: 'Java', type: 'Language', icon: javaIcon, border: 'border-java' },
+    { name: 'MySQL', type: 'Database', icon: mysqlIcon, border: 'border-mysql' },
+    { name: 'Android Studio', type: 'Mobile', icon: androidIcon, border: 'border-android' }
   ];
 
   return (
@@ -21,7 +30,7 @@ function Skills() {
       <div className="skills-grid">
         {skills.map((skill) => (
           <div className="skill-card" key={skill.name}>
-            {skill.icon}
+            <img src={skill.icon} alt={skill.name} className="skill-icon" />
             <div className="skill-name">{skill.name}</div>
             <div className="skill-type">{skill.type}</div>
             <div className={`skill-border ${skill.border}`}></div>
