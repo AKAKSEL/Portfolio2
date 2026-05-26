@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap');
+
+:root {
+  --bg-main: #0B0E14;
+  --bg-card: #111827;
+  --bg-input: #1f2937;
+  --text-main: #ffffff;
+  --text-muted: #9CA3AF;
+  --border-light: rgba(255, 255, 255, 0.05);
+  --border-input: rgba(255, 255, 255, 0.1);
+  --nav-bg: rgba(11, 14, 20, 0.85);
+  --badge-bg: #111827;
+  --icon-bg: rgba(255,255,255,0.05);
+  --pill-bg: rgba(79, 70, 229, 0.1);
+  --image-mock: rgba(0,0,0,0.5);
+  --tag-bg: rgba(79, 70, 229, 0.1);
+  --btn-outline-border: rgba(255,255,255,0.2);
+}
+
+body.light-mode {
+  --bg-main: #f9fafb;
+  --bg-card: #ffffff;
+  --bg-input: #f3f4f6;
+  --text-main: #111827;
+  --text-muted: #4b5563;
+  --border-light: rgba(0, 0, 0, 0.1);
+  --border-input: rgba(0, 0, 0, 0.15);
+  --nav-bg: rgba(255, 255, 255, 0.85);
+  --badge-bg: #ffffff;
+  --icon-bg: rgba(0,0,0,0.05);
+  --pill-bg: rgba(79, 70, 229, 0.1);
+  --image-mock: rgba(0,0,0,0.05);
+  --tag-bg: rgba(79, 70, 229, 0.1);
+  --btn-outline-border: rgba(0,0,0,0.2);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  min-height: 100vh;
+  line-height: 1.5;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Outfit', sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
