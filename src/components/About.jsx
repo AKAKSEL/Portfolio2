@@ -41,7 +41,7 @@ function About() {
             <div className="about-icon"><CheckCircle2 size={20} color="#10b981" /></div>
             <div className="about-details">
               <span className="about-label">Availability</span>
-              <span className="about-value">3-4 hours</span>
+              <span className="about-value">Part-time (6-7 hours/day)</span>
             </div>
           </div>
         </div>
